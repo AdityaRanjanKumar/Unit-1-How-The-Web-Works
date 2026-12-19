@@ -1,2 +1,10 @@
-# Unit-1-How-The-Web-Works
-Web Technology Unit 1 practical project on How the Web Works, Client-Server architecture, URL parts, and HTTP status codes.
+# Unit 1: Client-Server Architecture
+
+## Client-Server Architecture Diagram
+
+```mermaid
+flowchart LR
+    C[Client / Web Browser] -- "1. HTTP Request (URL)" --> S[Web Server]
+    S -- "2. Fetch Data" --> DB[(Database)]
+    DB -- "3. Return Data" --> S
+    S -- "4. HTTP Response (HTML, CSS, JS)" --> C

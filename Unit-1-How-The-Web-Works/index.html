@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How the Web Works</title>
+</head>
+<body>
+    <h1>How the Web Works</h1>
+    <p>When we type a website address in our browser, our device (the client) sends a request over the internet to a server. The server processes the request and sends back HTML, CSS, and JavaScript files so the browser can display the web page.</p>
+
+    <img src="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works/simple-client-server.png" alt="Client Server Model" width="500px" height="250px">
+
+    <h2>1. Client-Server Architecture</h2>
+    <p>The web works on a request-response model. The browser is the client that asks for data, and the web server is the computer that stores the website files and sends them back.</p>
+
+    <h2>2. Parts of a URL</h2>
+    <p>Example: <b>https://www.example.com:443/courses/web?unit=1#top</b></p>
+    <ul>
+        <li><b>https://</b> - Protocol (Scheme)</li>
+        <li><b>www.example.com</b> - Domain Name (Host)</li>
+        <li><b>443</b> - Port</li>
+        <li><b>/courses/web</b> - Path</li>
+        <li><b>?unit=1</b> - Query String</li>
+        <li><b>#top</b> - Fragment</li>
+    </ul>
+
+    <h2>3. Common HTTP Status Codes</h2>
+    <table border="1" cellpadding="6">
+        <tr>
+            <th>Status Code</th>
+            <th>Meaning</th>
+        </tr>
+        <tr>
+            <td>200</td>
+            <td>OK - Request was successful</td>
+        </tr>
+        <tr>
+            <td>301</td>
+            <td>Moved Permanently - Redirected to another URL</td>
+        </tr>
+        <tr>
+            <td>404</td>
+            <td>Not Found - Page does not exist</td>
+        </tr>
+        <tr>
+            <td>500</td>
+            <td>Internal Server Error - Problem on the server</td>
+        </tr>
+    </table>
+
+    <h2>4. Steps When a Browser Loads a Page</h2>
+    <ol>
+        <li>User types a URL in the browser.</li>
+        <li>DNS converts the domain name into an IP address.</li>
+        <li>Browser sends an HTTP GET request to the server.</li>
+        <li>Server sends back the HTML file and browser renders it.</li>
+    </ol>
+
+    <br/>
+    <hr/>
+    <p>Submitted by: Aditya Ranjan Kumar (B.Tech CSE AI/ML - 1st Sem)</p>
+    <a href="mailto:adityaranjankumar0011@gmail.com">Contact via E-mail</a>
+    <br/>
+    <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works" target="_blank">Read More on MDN</a>
+</body>
+</html>
